@@ -9,8 +9,11 @@ Introdução
  EPS
  <p>
      O grupo denominou-se Recomendação de Matricula UnB foi composto inicialmente por seis estudantes de MDS e logo após entrou uma pessoa de EPS e posteriormente outra de EPS. O grupo foi aos poucos se desfazendo restando apenas quatro de pessoas de MDS e uma pessoa de EPS. O trabalho foi prejudicado em seus aspectos gerencias e de 
-infra-estrutura / arquitetura devido a existência de apenas uma pessoa de EPS , que ficou com sobrecarga de trabalho.  Depois de alguns  estudantes saírem houve uma   redistribuição de tarefas e o grupo se adaptou-se a nova realidade, redistribui tarefas. O estudante de EPS apesar do esforço não conseguiu atingir seus objetivos que eram chegar na entrega continua ou pelo menos testar o software. Pesquisa foi feita sobre  o teste com Selenium, 
-EPS inisitiu  para que  teste fossem feitos com selenium o que foi posteriormente foi alvo de criticas pela equipe de MDS,pois ele julgou iniviavel na primeira,   em parte da segunda semana pós Release 1. Na outra parte da semana  
+infra-estrutura / arquitetura devido a existência de apenas uma pessoa de EPS , que ficou com sobrecarga de trabalho.  
+</p>
+<p>
+Depois de alguns  estudantes saírem houve uma   redistribuição de tarefas e o grupo se adaptou-se a nova realidade, redistribui tarefas. O estudante de EPS apesar do esforço não conseguiu atingir seus objetivos que eram chegar na entrega continua ou pelo menos testar o software. Pesquisa foi feita sobre  o teste com Selenium, 
+EPS inisitiu  para que  teste fossem feitos com selenium o que foi posteriormente foi alvo de criticas pela equipe de MDS,pois o grupo julgou inviavel A pesquisa com selenium foi feita na primeira,   em parte da segunda semana pós Release 1. Na outra parte da semana  
 o foco de EPS já era a Documentação do Projeto documentar as Sprints.
 </p>
  <p> 
